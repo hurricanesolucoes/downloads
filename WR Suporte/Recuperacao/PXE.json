@@ -1,0 +1,17 @@
+{
+    "schema":  1,
+    "version":  "1.0.0",
+    "tag":  "wr-pxe-rcd1780a1c9838434",
+    "files":  {
+                  "vmlinuz":  {
+                                  "size":  11580416,
+                                  "sha256":  "24ac39cea8115c16d6c8b045554f22f61ede35200e8523609212fa29eadeed8d",
+                                  "url":  "https://github.com/hurricanesolucoes/downloads/releases/download/wr-pxe-rcd1780a1c9838434/vmlinuz"
+                              },
+                  "system.wrp":  {
+                                     "size":  424584613,
+                                     "sha256":  "44f544a1af8d7c7652e1630981bef937900cc9196f171f8c00fbd24107455f78",
+                                     "url":  "https://github.com/hurricanesolucoes/downloads/releases/download/wr-pxe-rcd1780a1c9838434/system.wrp"
+                                 }
+              }
+}
