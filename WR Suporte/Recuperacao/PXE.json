@@ -1,17 +1,17 @@
 {
     "schema":  1,
-    "version":  "1.0.2",
-    "tag":  "wr-pxe-ra29dfbfaf6ff33d9",
+    "version":  "1.0.3",
+    "tag":  "wr-pxe-rd735b9e455197c2a",
     "files":  {
                   "vmlinuz":  {
                                   "size":  11580416,
                                   "sha256":  "24ac39cea8115c16d6c8b045554f22f61ede35200e8523609212fa29eadeed8d",
-                                  "url":  "https://github.com/hurricanesolucoes/downloads/releases/download/wr-pxe-ra29dfbfaf6ff33d9/vmlinuz"
+                                  "url":  "https://github.com/hurricanesolucoes/downloads/releases/download/wr-pxe-rd735b9e455197c2a/vmlinuz"
                               },
                   "system.wrp":  {
-                                     "size":  424596042,
-                                     "sha256":  "8bdeca4968f1a7aa25d8194af8792c0e3a84d0a946e473b813b507b65029915c",
-                                     "url":  "https://github.com/hurricanesolucoes/downloads/releases/download/wr-pxe-ra29dfbfaf6ff33d9/system.wrp"
+                                     "size":  424631966,
+                                     "sha256":  "46fc06c2c2728e40d7d03bea04d9942659d630e877b99ac990a13982a48fdf9a",
+                                     "url":  "https://github.com/hurricanesolucoes/downloads/releases/download/wr-pxe-rd735b9e455197c2a/system.wrp"
                                  }
               }
 }
