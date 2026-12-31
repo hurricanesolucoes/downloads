@@ -1,17 +1,17 @@
 {
     "schema":  1,
-    "version":  "1.0.7",
-    "tag":  "wr-pxe-ra699fd207f391bee",
+    "version":  "1.0.8",
+    "tag":  "wr-pxe-r6b0e024aa8fd597c",
     "files":  {
                   "vmlinuz":  {
                                   "size":  11580416,
-                                  "sha256":  "0fbbcdac10bcc324c88c7a67b856d1dc49237623abecce264f664d346696ecd1",
-                                  "url":  "https://github.com/hurricanesolucoes/downloads/releases/download/wr-pxe-ra699fd207f391bee/vmlinuz"
+                                  "sha256":  "d5d645fd0b92bc0cfb833badecb60e387eef993b6b2039a91c57bb4f5d6d1541",
+                                  "url":  "https://github.com/hurricanesolucoes/downloads/releases/download/wr-pxe-r6b0e024aa8fd597c/vmlinuz"
                               },
                   "system.wrp":  {
-                                     "size":  424648786,
-                                     "sha256":  "31ab721d7fcfb0e5e7dafb6f11353a95951558ed91f3d3c645544e7cb7208096",
-                                     "url":  "https://github.com/hurricanesolucoes/downloads/releases/download/wr-pxe-ra699fd207f391bee/system.wrp"
+                                     "size":  424647426,
+                                     "sha256":  "064a80f92a1eb9ffb05980d2561e6304def69b00474b1b1f79332493d98025b0",
+                                     "url":  "https://github.com/hurricanesolucoes/downloads/releases/download/wr-pxe-r6b0e024aa8fd597c/system.wrp"
                                  }
               }
 }
